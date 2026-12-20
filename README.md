@@ -14,6 +14,25 @@
 
 ---
 
+## Interface Preview
+
+### 1. Matchday Dashboard & Dual-Track Triple-Verification Card
+*Full Big-5 schedule, live rotation-shock badges (free ESPN), Shin-devigged Model vs. Market probabilities, and the 3-column Triple-Verification panel (`Quant Model` × `Market-Audit AI` × `Pure Blind AI`).*
+
+![Matchday Dashboard & Triple Verification](./docs/screenshots/triple_verification.png)
+
+### 2. Walk-Forward Out-of-Sample Backtest & Blind-AI Empirical Audit (`N = 5,982` / `N = 144`)
+*Zero-leakage rolling evaluation (`0.0110 ECE`, `67.53%` high-confidence hit rate) and 4-tier Triple-Verification accuracy ladder (`62.8%` Strong Triple Agreement vs. `25.6%` Diverge).*
+
+![Out-of-Sample Backtest & Triple-Verification Audit](./docs/screenshots/backtest_audit.png)
+
+### 3. AI Quantitative Portfolio Lab (Lineup-Triggered Virtual Ledger)
+*Waits dynamically for the primary kickoff wave's official starting XIs, records auditable 100-pt virtual research allocations with full DeepSeek reasoning chains, and tracks real cumulative equity (including drawdowns).*
+
+![AI Quantitative Portfolio Lab](./docs/screenshots/quant_lab.png)
+
+---
+
 ## Why This Project?
 
 Most open-source football prediction repositories are static notebooks fitting a single classifier on an old CSV. **Qiu Research Platform** is a full, unattended, production-grade quantitative research stack covering Europe's Big-5 leagues (`E0` Premier League, `D1` Bundesliga, `SP1` La Liga, `I1` Serie A, `F1` Ligue 1):
@@ -29,18 +48,18 @@ Most open-source football prediction repositories are static notebooks fitting a
 
 ## Empirical Out-of-Sample Results
 
-### 1. Shin De-Vig Calibration (`N = 5,964` Big-5 matches)
-- Reduced global Expected Calibration Error (**ECE**) by **7.4%** (`0.01216 → 0.01126`) vs. Power de-vig.
-- Improved high-confidence (`≥ 55%`) 1X2 accuracy from `67.29%` to **`67.49%`** with lower long-tail LogLoss.
+### 1. Walk-Forward Quantitative Calibration (`N = 5,982` Big-5 matches, `2023-08` – `2026-12`)
+- **Global 1X2 Accuracy**: `53.98%` (`54.58%` closing-line benchmark) · **High-Confidence (`≥ 55%`)**: **`67.53%`** (`2,387` matches) · **Top-1 Exact Score**: `13.31%` (Top-3 coverage `34.10%`).
+- **Expected Calibration Error (ECE)**: **`0.0110`** (Brier `0.5740`) — Shin (1991/1993) de-vig reduced global ECE by **7.4%** vs. Power de-vig.
 
-### 2. Dual-Track Blind-AI Triple Verification (`N = 127` strictly pre-match zero-leakage matches)
+### 2. Dual-Track Blind-AI Triple Verification (`N = 144` strictly pre-match zero-leakage matches)
 
-| Verification Bucket | Sample Size | 1X2 Accuracy / Score Hit | Statistical Signal |
+| Verification Bucket | Sample Size | Model / AI Hit Rate | Statistical Signal |
 |---|---:|---:|---|
-| **Triple Agreement** (`Model == Market AI == Blind AI`) | 81 | **51.9%** (42/81) | vs. Any Diverge `30.4%` (`+21.4 pt`, `p = 0.0195`) |
-| **Market-Audit AI Agrees with Model** | 93 | **50.5%** (47/93) | vs. Diverge `26.5%` (`+24.1 pt`, `p = 0.0156`) |
-| **Both AIs Diverge from Model** | 20 | Model drops to **25.0%** (5/20) | Both AIs hit **45.0%** (9/20) — effective trap filter |
-| **Blind Exact-Score Resonance** (`Model Top-3 ∩ Blind Top-2`) | 48 | **20.8%** exact score (10/48) | vs. Non-Resonance `7.6%` (6/79) (`p = 0.0293`) |
+| **Strong Triple Agreement** (High-Conf + 3-Way Consensus, No Warning) | 43 | **62.8%** (27/43) | Monotonic top tier across 4-level ladder |
+| **All-3-Way Consensus** (`Model == Market AI == Blind AI`) | 92 | **54.4%** (50/92) | vs. Any Diverge `30.8%` (`+23.6 pt`, **`p = 0.006`**) |
+| **Both AIs Diverge from Model** (`Market AI != Model & Blind AI != Model`) | 24 | Model drops to **25.0%** (6/24) | Both AIs hit **41.7%** — effective trap filter |
+| **Blind Exact-Score Resonance** (Model Single-Pick = Blind Top-1) | 56 | **17.9%** exact score (10/56) | vs. Non-Resonance `10.2%` (Blind Top-1 `14.6%`, Top-2 `24.3%`) |
 
 ---
 
