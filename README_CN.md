@@ -139,17 +139,24 @@ npm run dev
 
 ---
 
-## 环境变量说明（`.env`）
+## 配置与 API Key 填写说明（`.env`）
 
-参考 [`.env.example`](./.env.example)，**切勿将 `.env` 或任何 `*_key.txt` 提交到 Git 仓库**：
+> **重要提示**：本开源仓库**不包含任何内置 API Key**。请先在项目根目录复制 [`.env.example`](./.env.example) 为 `.env`，再按你需要开启的功能**自行申请并填入你自己的 Key**（`.gitignore` 已屏蔽 `.env` 与 `*_key.txt`，请勿提交到仓库）：
+>
+> ```bash
+> cp .env.example .env
+> # 打开 .env 填入你自己的 API Key，然后重启后端（或执行 docker compose up -d）
+> ```
 
-| 环境变量 | 是否必填 | 解锁能力 |
-|---|:---:|---|
-| *（全部留空）* | — | 五大联赛历史数据、Shin+Dixon-Coles 建模、积分榜、历史回测、**免费 ESPN 赛前首发与赛后统计** |
-| `DEEPSEEK_API_KEY` | 可选 | 双轨盲测 AI 三重验证、单场/每日 AI 简报、流式联网追问、AI 量化实验室 |
-| `API_FOOTBALL_KEY` | 可选 | 免费 100 次/天专攻多机构实时欧赔/亚盘/大小球走势追踪与伤停同步 |
-| `FOOTBALL_DATA_TOKEN` | 可选 | 通过 `football-data.org` 免费接口高频补齐近期赛果与未来 8 天赛程 |
-| `QIU_ADMIN_TOKEN` | 可选 | 远程触发 `POST /api/admin/*` 运维接口的令牌（不填则仅允许本机 `127.0.0.1` 调用） |
+| 环境变量 | 对应必填场景 | 官方申请地址 |
+|---|---|---|
+| *（全部留空）* | 基础核心闭环：五大联赛历史数据、Shin + Dixon-Coles 建模、积分榜、样本外回测、**免费 ESPN 赛前首发与赛后统计** | 免费公开源，无需 Key |
+| `DEEPSEEK_API_KEY` | 开启**双轨盲测 AI 三重验证、单场/每日 AI 简报、流式联网追问、AI 量化实验室**必填 | [DeepSeek 开放平台](https://platform.deepseek.com/) |
+| `API_FOOTBALL_KEY` | 开启**多源实时市场基准（`1X2` / 让球指数 / `大小球 2.5` 走势）与赛前伤停同步**必填（免费档 100 次/天） | [API-Football (api-sports.io)](https://www.api-football.com/) |
+| `FOOTBALL_DATA_TOKEN` | 开启**近期赛果高频同步与未来 8 天赛程自动补全**必填（免费档即可） | [football-data.org](https://www.football-data.org/) |
+| `QIU_ADMIN_TOKEN` | 可选：远程调用 `POST /api/admin/*` 手动刷新接口时的鉴权令牌（不填则仅允许本机调用） | 自行生成任意随机字符串 |
+
+*（除 `.env` 环境变量外，后端也兼容在已被 `.gitignore` 忽略的 `backend/data/` 目录下放置 `deepseek_key.txt`、`apifootball_key.txt`、`api_key.txt`。）*
 
 ---
 

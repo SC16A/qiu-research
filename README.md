@@ -139,17 +139,24 @@ Want to preview the UI immediately without fetching data? Run `npm run dev:mock`
 
 ---
 
-## Configuration (`.env`)
+## Configuration & API Keys (`.env`)
 
-All keys in [`.env.example`](./.env.example) are **strictly optional**—never commit `.env` or `*_key.txt`:
+> **Important**: This repository contains **no built-in API keys**. Copy [`.env.example`](./.env.example) to `.env` in the project root and fill in **your own keys** for the features you want to enable (never commit `.env` or `*_key.txt`):
+>
+> ```bash
+> cp .env.example .env
+> # Edit .env and paste your own API keys, then restart the backend (or `docker compose up -d`)
+> ```
 
-| Variable | Required? | What It Enables |
-|---|:---:|---|
-| *(none)* | — | Full Big-5 historical data, Dixon-Coles + Shin models, standings, backtests, and **free ESPN pre-match lineups + post-match stats** |
-| `DEEPSEEK_API_KEY` | Optional | Dual-Track Blind-AI Triple Verification, daily match briefs, streaming match Q&A chat, and AI Quant Lab |
-| `API_FOOTBALL_KEY` | Optional | Dedicated multi-source live market benchmarks (`1X2` / Asian Handicap / `O/U 2.5`) & injury sync (`100 req/day` free tier) |
-| `FOOTBALL_DATA_TOKEN` | Optional | Fast recent result sync & 8-day upcoming fixtures via `football-data.org` |
-| `QIU_ADMIN_TOKEN` | Optional | Remote bearer token (`X-Admin-Token`) for manual `POST /api/admin/*` triggers (localhost-only if unset) |
+| Environment Variable | Required For | Where to Obtain (Free / Pay-as-you-go) |
+|---|---|---|
+| *(leave all blank)* | Core Big-5 historical data, Dixon-Coles + Shin models, standings, backtests & **free ESPN live lineups / post-match stats** | Built-in free sources (no key required) |
+| `DEEPSEEK_API_KEY` | **Required** for Dual-Track Blind-AI Triple Verification, daily match briefs, streaming match Q&A chat & AI Quant Lab | [DeepSeek Open Platform](https://platform.deepseek.com/) |
+| `API_FOOTBALL_KEY` | **Required** for real-time multi-source market benchmarks (`1X2` / Asian Handicap / `O/U 2.5`) & pre-match injury sync (`100 req/day` free tier) | [API-Football (api-sports.io)](https://www.api-football.com/) |
+| `FOOTBALL_DATA_TOKEN` | **Required** for fast recent match results & 8-day upcoming fixtures sync | [football-data.org](https://www.football-data.org/) (free tier) |
+| `QIU_ADMIN_TOKEN` | Optional — remote bearer token (`X-Admin-Token`) for `POST /api/admin/*` triggers (localhost-only if unset) | Generate any random string yourself |
+
+*(Alternatively, the backend also supports placing raw keys in git-ignored files under `backend/data/`: `deepseek_key.txt`, `apifootball_key.txt`, and `api_key.txt`.)*
 
 ---
 
