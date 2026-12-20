@@ -1,0 +1,283 @@
+{
+  "home": "Chelsea",
+  "away": "Man United",
+  "home_cn": "切尔西",
+  "away_cn": "曼联",
+  "stats": {
+    "teams": [
+      "Chelsea",
+      "Manchester United"
+    ],
+    "rows": [
+      {
+        "label": "控球率",
+        "home": "59%",
+        "away": "41%",
+        "share": 0.59
+      },
+      {
+        "label": "射正",
+        "home": 10,
+        "away": 5,
+        "share": 0.667
+      },
+      {
+        "label": "射门",
+        "home": 19,
+        "away": 12,
+        "share": 0.613
+      },
+      {
+        "label": "射偏",
+        "home": 6,
+        "away": 4,
+        "share": 0.6
+      },
+      {
+        "label": "角球",
+        "home": 8,
+        "away": 7,
+        "share": 0.533
+      },
+      {
+        "label": "犯规",
+        "home": 8,
+        "away": 20,
+        "share": 0.286
+      },
+      {
+        "label": "越位",
+        "home": 3,
+        "away": 2,
+        "share": 0.6
+      },
+      {
+        "label": "传球",
+        "home": 561,
+        "away": 396,
+        "share": 0.586
+      },
+      {
+        "label": "黄牌",
+        "home": 1,
+        "away": 4,
+        "share": 0.2
+      }
+    ]
+  },
+  "lineups": {
+    "teams": [
+      {
+        "team": "Chelsea",
+        "formation": "4-2-3-1",
+        "start": [
+          {
+            "name": "M. Penders",
+            "cn": "佩恩德尔斯"
+          },
+          {
+            "name": "Joshua Kofi Acheampong",
+            "cn": "若舒阿科菲阿"
+          },
+          {
+            "name": "W. Fofana",
+            "cn": "福法纳"
+          },
+          {
+            "name": "L. Colwill",
+            "cn": "科尔维尔"
+          },
+          {
+            "name": "M. Palestra",
+            "cn": "帕莱斯特拉"
+          },
+          {
+            "name": "R. Lavia",
+            "cn": "拉维阿"
+          },
+          {
+            "name": "M. Caicedo",
+            "cn": "卡伊塞多"
+          },
+          {
+            "name": "Estêvão",
+            "cn": "埃斯特夫奥"
+          },
+          {
+            "name": "C. Palmer",
+            "cn": "帕尔梅尔"
+          },
+          {
+            "name": "M. Rogers",
+            "cn": "罗格尔斯"
+          },
+          {
+            "name": "Pedro Neto",
+            "cn": "佩德罗内托"
+          }
+        ],
+        "subs": 9
+      },
+      {
+        "team": "Manchester United",
+        "formation": "4-2-3-1",
+        "start": [
+          {
+            "name": "S. Lammens",
+            "cn": "拉梅恩斯"
+          },
+          {
+            "name": "L. Yoro",
+            "cn": "伊奥罗"
+          },
+          {
+            "name": "H. Maguire",
+            "cn": "马古伊雷"
+          },
+          {
+            "name": "Lisandro Martínez",
+            "cn": "利萨恩德罗马"
+          },
+          {
+            "name": "Diogo Dalot",
+            "cn": "迪奥戈达洛特"
+          },
+          {
+            "name": "Andrey Santos",
+            "cn": "阿恩德雷伊萨"
+          },
+          {
+            "name": "C. Baleba",
+            "cn": "巴莱巴"
+          },
+          {
+            "name": "A. Diallo",
+            "cn": "迪阿洛"
+          },
+          {
+            "name": "Bruno Fernandes",
+            "cn": "布鲁诺费尔纳"
+          },
+          {
+            "name": "Matheus Cunha",
+            "cn": "马特乌斯库恩"
+          },
+          {
+            "name": "B. Mbeumo",
+            "cn": "姆贝乌莫"
+          }
+        ],
+        "subs": 9
+      }
+    ]
+  },
+  "injuries": {
+    "home": [],
+    "away": [],
+    "penalty": {
+      "home": 0.0,
+      "away": 0.0,
+      "net": 0.0
+    }
+  },
+  "odds": {
+    "books": [
+      {
+        "book": "参考机构 A***",
+        "h": 1.83,
+        "d": 3.8,
+        "a": 4.1,
+        "probs": {
+          "h": 0.5187,
+          "d": 0.2498,
+          "a": 0.2315
+        }
+      },
+      {
+        "book": "参考机构 B***",
+        "h": 1.82,
+        "d": 3.9,
+        "a": 4.0,
+        "probs": {
+          "h": 0.5204,
+          "d": 0.2428,
+          "a": 0.2368
+        }
+      },
+      {
+        "book": "参考机构 C***",
+        "h": 1.83,
+        "d": 4.0,
+        "a": 3.75,
+        "probs": {
+          "h": 0.514,
+          "d": 0.2352,
+          "a": 0.2508
+        }
+      },
+      {
+        "book": "参考机构 D***",
+        "h": 1.8,
+        "d": 3.9,
+        "a": 3.9,
+        "probs": {
+          "h": 0.52,
+          "d": 0.24,
+          "a": 0.24
+        }
+      },
+      {
+        "book": "参考机构 E***",
+        "h": 1.8,
+        "d": 3.8,
+        "a": 3.8,
+        "probs": {
+          "h": 0.5135,
+          "d": 0.2432,
+          "a": 0.2432
+        }
+      },
+      {
+        "book": "参考机构 F***",
+        "h": 1.8,
+        "d": 3.8,
+        "a": 3.9,
+        "probs": {
+          "h": 0.5167,
+          "d": 0.2448,
+          "a": 0.2385
+        }
+      }
+    ],
+    "consensus": {
+      "h": 0.5172,
+      "d": 0.2426,
+      "a": 0.2401
+    },
+    "n_books": 6,
+    "overround": 0.0663
+  },
+  "ah": {
+    "open": {
+      "line": -0.5,
+      "home": 1.8,
+      "away": 2.03
+    },
+    "close": {
+      "line": -0.25,
+      "home": 1.95,
+      "away": 1.93
+    },
+    "movement": {
+      "line_change": 0.25,
+      "bias": "away"
+    },
+    "model": {
+      "home_ev": -0.1707,
+      "away_ev": 0.0948,
+      "home_fair": 2.1706,
+      "away_fair": 1.8543
+    },
+    "hot_favorite": false
+  }
+}

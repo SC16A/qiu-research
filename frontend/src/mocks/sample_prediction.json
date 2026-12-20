@@ -1,0 +1,117 @@
+{
+  "home": "Rennes",
+  "away": "Lille",
+  "home_cn": "雷恩",
+  "away_cn": "里尔",
+  "league": "F1",
+  "league_cn": "法甲",
+  "date": "2026-11-08",
+  "time": "14:00",
+  "time_bj": "22:00",
+  "probs": {
+    "h": 0.3761,
+    "d": 0.2525,
+    "a": 0.3714
+  },
+  "lean": "H",
+  "confidence": 0.376,
+  "confidence_label": "低",
+  "expected_goals": {
+    "home": 1.35,
+    "away": 1.43,
+    "total": 2.79,
+    "injury_adjust": 0.0
+  },
+  "over25": 0.5274,
+  "btts": 0.5691,
+  "score_top": [
+    [
+      "1-1",
+      0.1239
+    ],
+    [
+      "1-2",
+      0.0857
+    ],
+    [
+      "0-1",
+      0.084
+    ],
+    [
+      "2-1",
+      0.0808
+    ],
+    [
+      "1-0",
+      0.079
+    ],
+    [
+      "0-0",
+      0.066
+    ]
+  ],
+  "poisson": {
+    "h": 0.3505,
+    "d": 0.262,
+    "a": 0.3876
+  },
+  "elo": {
+    "h": 0.4017,
+    "d": 0.243,
+    "a": 0.3553
+  },
+  "rho": -0.036,
+  "market": {
+    "h": 0.4445,
+    "d": 0.2571,
+    "a": 0.2985
+  },
+  "divergence_pt": 7.29,
+  "fused": {
+    "probs": {
+      "h": 0.4252,
+      "d": 0.2558,
+      "a": 0.319
+    },
+    "lean": "H",
+    "model_weight": 0.28
+  },
+  "attribution": {
+    "poisson_pt": -9.4,
+    "elo_pt": -4.28,
+    "home_adv_pt": 7.71,
+    "form_pt": 0.9,
+    "injury_pt": null,
+    "residual_pt": -18.01
+  },
+  "squad_value": {
+    "home": 237650000.0,
+    "away": 284075000.0,
+    "ratio": -0.163
+  },
+  "xg_view": null,
+  "form5": {
+    "home": "LWLWL",
+    "away": "LWDDW"
+  },
+  "strength": {
+    "home": {
+      "attack": 0.329,
+      "defense": -0.067,
+      "attack_rank": 3,
+      "defense_rank": 18,
+      "n_teams": 24
+    },
+    "away": {
+      "attack": 0.112,
+      "defense": 0.416,
+      "attack_rank": 10,
+      "defense_rank": 2,
+      "n_teams": 24
+    }
+  },
+  "result": {
+    "h": 1,
+    "a": 2
+  }
+}

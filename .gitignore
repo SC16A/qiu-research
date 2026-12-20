@@ -1,0 +1,50 @@
+# Environment & secrets (NEVER commit!)
+.env
+.env.*
+!.env.example
+!frontend/.env.mock
+**/*_key.txt
+**/api_key.txt
+**/apifootball_key.txt
+**/deepseek_key.txt
+**/mail_config.json
+**/licenses.json
+*.pem
+*.key
+
+# Runtime databases & scraped/generated data
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+backend/data/raw/
+backend/data/processed/
+backend/data/cache/
+backend/data/external/
+backend/data/*.csv
+backend/data/*.json
+backend/reports/
+backend/state/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp

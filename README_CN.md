@@ -1,0 +1,145 @@
+# 绿茵数研 · Qiu Research Platform（开源核心版）
+
+**五大联赛概率校准建模 · 免费 ESPN 实时首发与轮换预警 · 多机构盘口追踪 · 双轨盲测 AI 三重验证与量化实验室**
+
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](./LICENSE)
+[![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB.svg)](https://www.python.org/)
+[![React 19 + TypeScript](https://img.shields.io/badge/Frontend-React_19_+_TS-61DAFB.svg)](./frontend)
+[![在线体验](https://img.shields.io/badge/Online_Demo-6a6a6.xyz-10B981.svg)](https://6a6a6.xyz)
+
+[English](./README.md) | **简体中文**
+
+> **学术与合规免责声明**
+> 本项目严格定位为**体育统计学建模、概率校准（ECE / Brier / LogLoss）、零泄露样本外回测与大语言模型去锚定决策研究工具**。系统不涉及任何真实资金交易，不构成任何投注、购彩或财务建议。
+
+---
+
+## 项目亮点
+
+与 GitHub 上常见的「静态 CSV + 单次脚本 Demo」不同，这是一套**可长期无人值守运行的端到端足球量化研究平台**，完整覆盖欧洲五大联赛（英超 `E0` / 德甲 `D1` / 西甲 `SP1` / 意甲 `I1` / 法甲 `F1`）：
+
+- **零付费 Key 即可跑通核心闭环**：不填任何付费 Key 也能直接基于免费 `football-data.co.uk` 历史赛果、免费 `ClubElo` 欧战战力，以及自研**免费无限制 ESPN 通道（`espn_source.py`）**跑齐概率建模、赛前官方首发与赛后技术统计。
+- **Shin（申氏）去水 + 逆溢价率加权共识**：内置精确二分法求解 Shin (1991/1993) 模型剥离冷门长尾抽水偏差，按 `1 / margin^1.5` 向低溢价做市源倾斜，并与 **Dixon-Coles** 及泊松精确对齐比分矩阵融合。
+- **免费 3 分钟级赛前首发与轮换冲击评估**：赛前 `T-80m ~ T-0m` 动态切至每 3 分钟并发轮询免费 ESPN 接口（`0` API 额度，96/96 五大联赛球队全映射），对比近期常规主力名单，首发公布后秒级点亮**大幅轮换预警**。
+- **UTC 锚定 5 档自适应盘口追踪引擎**：配置可选的 `API-Football` 免费档（100 次/天）后，将 ~90% 额度专攻多机构实时 `1X2` + 亚盘主盘 + `大小球 2.5` 走势，内置 `92 - 2 × 未开赛场数` 留存护栏与终盘冲刺档，大周末也不会提前耗尽额度，跨零点欧陆夜场（`00:30–04:00`）全程不丢终盘。
+- **去锚定双轨 AI 三重验证**：在量化模型之外并行引入两套独立的 DeepSeek 验证轨——**Track 1（去锚定市场+资讯审计）** 与 **Track 2（纯基本面盲测，彻底隐去盘口与模型结论）**，实证筛选高置信共识与低效陷阱。
+- **AI 量化组合实验室（`arena.py`）**：自动识别当日主波次开球时间，等待免费通道抓齐官方首发并刷新首发后盘口再由 DeepSeek 生成每期 `100 pts` 不可篡改模拟研究组合，留存完整推理链并在完赛后自动核验净值。
+
+---
+
+## 样本外实证回测数据
+
+### 1. Shin 申氏去水校准实测（五大联赛 `5,964` 场）
+- 相比 Power 幂次去水，全局校准误差（**ECE**）进一步下降 **7.4%**（`0.01216 → 0.01126`）；
+- 高置信区间（`≥ 55%`）1X2 命中率由 `67.29%` 提升至 **`67.49%`**，长尾 LogLoss 更优。
+
+### 2. 双轨盲测 AI 三重验证（`127` 场严格赛前零泄露回测）
+
+| 验证分层 | 样本数 | 1X2 命中率 / 比分命中率 | 统计检验结论 |
+|---|---:|---:|---|
+| **三重共振一致**（模型 = 市场审计 AI = 纯盲测 AI） | 81 | **51.9%**（42/81） | 对比任意分歧 `30.4%`（`+21.4 pt`，`p = 0.0195`） |
+| **市场审计 AI 与模型一致** | 93 | **50.5%**（47/93） | 对比分歧 `26.5%`（`+24.1 pt`，`p = 0.0156`） |
+| **双 AI 同时否定模型** | 20 | 模型骤降至 **25.0%**（5/20） | 双 AI 一致方向命中 **45.0%**（9/20），显著排雷 |
+| **盲测比分共振**（模型 Top-3 ∩ 盲测 Top-2） | 48 | **20.8%** 精确命中比分（10/48） | 对比无共振 `7.6%`（6/79）（`p = 0.0293`） |
+
+---
+
+## 系统架构
+
+```mermaid
+flowchart LR
+    FD["football-data.co.uk\n免费历史赛果与赛程"] --> Core["量化建模核心\nShin 去水 + Dixon-Coles\n+ 泊松对齐比分矩阵"]
+    CE["ClubElo & xG\n免费欧战战力"] --> Core
+    ESPN["ESPN 公开足球接口\n免费 0 额度 · T-80m..0m"] --> LU["官方首发 / 轮换冲击\n赛后统计与关键事件"]
+    AF["API-Football（可选）\n100次/天专攻实时盘口"] --> Odds["5档自适应盘口引擎\n1X2 + 亚盘 + 大小球2.5"]
+    LU --> Core
+    Odds --> Core
+    Core --> API["FastAPI 服务\n+ 动态后台调度器"]
+    DS["DeepSeek LLM（可选）\n双轨盲测三重验证 + 量化实验"] <--> API
+    API --> UI["React 19 + TypeScript\n+ Tailwind CSS v4 前端"]
+```
+
+---
+
+## Open-Core 开源边界与 AGPL-3.0 协议
+
+本仓库采用 **Open-Core + GNU AGPL-3.0** 模式（详见 [LICENSE](./LICENSE)）：
+
+- **本仓库完整开源（AGPL-3.0）**：核心概率与比分建模引擎、免费 ESPN 首发与赛后统计通道、5 档自适应盘口引擎、双轨盲测 AI 三重验证、AI 量化实验室、动态调度器、FastAPI 接口、Docker 一键部署配置与 React 前端界面。
+- **保留为线上站私有模块（未包含于本仓库）**：托管站 [6a6a6.xyz](https://6a6a6.xyz) 的账号注册登录、激活码计费系统、邮件发信服务、用户反馈工单、访客反爬统计与宣传图文生成后台。
+
+> 根据 **AGPL-3.0** 第 13 条：如果你修改本项目并将其部署到服务器对外提供网站或网络 API 服务，必须以 AGPL-3.0 协议向所有联网用户公开完整的服务端源代码。
+
+---
+
+## 3 分钟快速启动
+
+### 方式一：Docker Compose 一键部署（推荐）
+
+```bash
+git clone https://github.com/SC16A/qiu-research.git
+cd qiu-research
+
+# 可选：复制环境变量模板（所有 API Key 均可留空，零成本直接启动）
+cp .env.example .env
+
+# 启动后端 (:8000) 与前端 (:3000)
+docker compose up -d --build
+
+# 拉取免费五大联赛历史赛果与最新赛程（无需任何 API Key）
+docker compose exec backend python -m qiu fetch
+```
+
+访问 **http://localhost:3000** 即可使用（接口文档位于 **http://localhost:8000/docs**）。
+
+### 方式二：本地源码运行（Python 3.12+ & Node 20+）
+
+```bash
+# 1. 启动后端
+cd backend
+python -m venv .venv
+source .venv/bin/activate          # Windows PowerShell: .venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+
+# 拉取免费五大联赛历史数据与待赛赛程
+python -m qiu fetch
+
+# 启动 FastAPI 与后台动态调度器
+uvicorn api:app --host 0.0.0.0 --port 8000
+```
+
+```bash
+# 2. 另开终端启动前端
+cd frontend
+npm install
+npm run dev
+```
+
+访问 **http://localhost:5173**（Vite 已内置 `/api` 代理转发至 `localhost:8000`）。
+如果只想先离线预览前端界面，在 `frontend/` 下运行 `npm run dev:mock` 即可加载内置样例数据。
+
+---
+
+## 环境变量说明（`.env`）
+
+参考 [`.env.example`](./.env.example)，**切勿将 `.env` 或任何 `*_key.txt` 提交到 Git 仓库**：
+
+| 环境变量 | 是否必填 | 解锁能力 |
+|---|:---:|---|
+| *（全部留空）* | — | 五大联赛历史数据、Shin+Dixon-Coles 建模、积分榜、历史回测、**免费 ESPN 赛前首发与赛后统计** |
+| `DEEPSEEK_API_KEY` | 可选 | 双轨盲测 AI 三重验证、单场/每日 AI 简报、流式联网追问、AI 量化实验室 |
+| `API_FOOTBALL_KEY` | 可选 | 免费 100 次/天专攻多机构实时欧赔/亚盘/大小球走势追踪与伤停同步 |
+| `FOOTBALL_DATA_TOKEN` | 可选 | 通过 `football-data.org` 免费接口高频补齐近期赛果与未来 8 天赛程 |
+| `QIU_ADMIN_TOKEN` | 可选 | 远程触发 `POST /api/admin/*` 运维接口的令牌（不填则仅允许本机 `127.0.0.1` 调用） |
+
+---
+
+## 数据源声明
+
+本仓库**不包含也不分发**任何第三方历史原始数据与抓取缓存；运行初始化脚本时由部署者自行从公开源拉取，请遵守各数据源的使用条款：
+
+- 历史赛果与基础赛程：[football-data.co.uk](https://www.football-data.co.uk/)
+- 官方赛前首发与赛后技术统计/事件：ESPN 公开足球数据接口
+- 欧战战力评级：[ClubElo](http://clubelo.com/)
+- 可选实时盘口、伤停与赛程同步：[API-Football](https://www.api-football.com/)、[football-data.org](https://www.football-data.org/)
+- 可选大语言模型推理：[DeepSeek](https://platform.deepseek.com/)

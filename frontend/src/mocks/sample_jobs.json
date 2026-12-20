@@ -1,0 +1,78 @@
+{
+  "enabled": true,
+  "started_at": "2026-11-15 15:23:20",
+  "jobs": [
+    {
+      "name": "quick_sync",
+      "label": "快速同步赛果",
+      "schedule": "每 2 小时（当前时段）",
+      "last_run": "2026-11-15 15:23:40",
+      "last_result": "新增 0 场",
+      "next_run": "2026-11-15 17:23:40",
+      "in_seconds": 7182
+    },
+    {
+      "name": "full_update",
+      "label": "每日全量更新",
+      "schedule": "每天 06:50",
+      "last_run": null,
+      "last_result": null,
+      "next_run": "2026-11-16 06:50:00",
+      "in_seconds": 55561
+    },
+    {
+      "name": "injuries",
+      "label": "同步伤停",
+      "schedule": "每天 08:20",
+      "last_run": null,
+      "last_result": null,
+      "next_run": "2026-11-16 08:20:00",
+      "in_seconds": 60961
+    },
+    {
+      "name": "postmatch",
+      "label": "采集赛后数据",
+      "schedule": "每天 07:00",
+      "last_run": null,
+      "last_result": null,
+      "next_run": "2026-11-16 07:00:00",
+      "in_seconds": 56161
+    },
+    {
+      "name": "predict",
+      "label": "生成预测快照",
+      "schedule": "每天 08:40",
+      "last_run": null,
+      "last_result": null,
+      "next_run": "2026-11-16 08:40:00",
+      "in_seconds": 62161
+    },
+    {
+      "name": "jingcai",
+      "label": "拉竞彩赔率",
+      "schedule": "每 60 分钟",
+      "last_run": null,
+      "last_result": null,
+      "next_run": "2026-11-15 15:23:30",
+      "in_seconds": -27
+    },
+    {
+      "name": "odds_live",
+      "label": "追踪未开赛赔率",
+      "schedule": "每 30 分钟",
+      "last_run": null,
+      "last_result": null,
+      "next_run": "2026-11-15 15:23:30",
+      "in_seconds": -27
+    },
+    {
+      "name": "prematch",
+      "label": "赛前抓首发",
+      "schedule": "每 5 分钟",
+      "last_run": null,
+      "last_result": null,
+      "next_run": "2026-11-15 15:23:30",
+      "in_seconds": -27
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "team": "Arsenal",
+  "team_cn": "阿森纳",
+  "league": "E0",
+  "league_cn": "英超",
+  "season": "2627",
+  "rank": 1,
+  "asof": "2026-11-08",
+  "home": {
+    "played": 5,
+    "won": 5,
+    "drawn": 0,
+    "lost": 0,
+    "gf": 10,
+    "ga": 2,
+    "ppg": 3.0
+  },
+  "away": {
+    "played": 5,
+    "won": 4,
+    "drawn": 0,
+    "lost": 1,
+    "gf": 5,
+    "ga": 3,
+    "ppg": 2.4
+  },
+  "season_form": "WWWWLWWWWW",
+  "recent": [
+    {
+      "date": "2026-11-07",
+      "opponent": "Hull",
+      "opponent_cn": "赫尔城",
+      "venue": "home",
+      "score": "1-0",
+      "result": "W"
+    },
+    {
+      "date": "2026-11-01",
+      "opponent": "Liverpool",
+      "opponent_cn": "利物浦",
+      "venue": "away",
+      "score": "1-0",
+      "result": "W"
+    },
+    {
+      "date": "2026-10-24",
+      "opponent": "Everton",
+      "opponent_cn": "埃弗顿",
+      "venue": "home",
+      "score": "2-0",
+      "result": "W"
+    },
+    {
+      "date": "2026-10-18",
+      "opponent": "Nott'm Forest",
+      "opponent_cn": "诺丁汉森林",
+      "venue": "away",
+      "score": "1-0",
+      "result": "W"
+    },
+    {
+      "date": "2026-10-10",
+      "opponent": "Leeds",
+      "opponent_cn": "利兹联",
+      "venue": "home",
+      "score": "2-1",
+      "result": "W"
+    },
+    {
+      "date": "2026-09-19",
+      "opponent": "Brighton",
+      "opponent_cn": "布莱顿",
+      "venue": "away",
+      "score": "0-3",
+      "result": "L"
+    },
+    {
+      "date": "2026-09-12",
+      "opponent": "Sunderland",
+      "opponent_cn": "桑德兰",
+      "venue": "away",
+      "score": "2-0",
+      "result": "W"
+    },
+    {
+      "date": "2026-09-06",
+      "opponent": "Chelsea",
+      "opponent_cn": "切尔西",
+      "venue": "home",
+      "score": "2-1",
+      "result": "W"
+    },
+    {
+      "date": "2026-08-31",
+      "opponent": "Aston Villa",
+      "opponent_cn": "阿斯顿维拉",
+      "venue": "away",
+      "score": "1-0",
+      "result": "W"
+    },
+    {
+      "date": "2026-08-21",
+      "opponent": "Coventry",
+      "opponent_cn": "考文垂",
+      "venue": "home",
+      "score": "3-0",
+      "result": "W"
+    }
+  ],
+  "scored": {
+    "mean": 1.5,
+    "max": 3,
+    "blank": 1
+  },
+  "squad": {
+    "total_value": 648000000.0,
+    "players": [
+      {
+        "player": "Declan Rice",
+        "player_cn": "德克拉恩里塞",
+        "value": 120000000.0,
+        "starts": 4
+      },
+      {
+        "player": "Bukayo Saka",
+        "player_cn": "布卡伊奥萨卡",
+        "value": 110000000.0,
+        "starts": 3
+      },
+      {
+        "player": "William Saliba",
+        "player_cn": "维利阿姆萨利",
+        "value": 100000000.0,
+        "starts": 4
+      },
+      {
+        "player": "Gabriel",
+        "player_cn": "加布里尔",
+        "value": 75000000.0,
+        "starts": 4
+      },
+      {
+        "player": "Eberechi Eze",
+        "player_cn": "埃贝雷基埃泽",
+        "value": 65000000.0,
+        "starts": 4
+      },
+      {
+        "player": "Riccardo Calafiori",
+        "player_cn": "里卡尔多卡拉",
+        "value": 55000000.0,
+        "starts": 4
+      },
+      {
+        "player": "Myles Lewis-Skelly",
+        "player_cn": "姆伊莱斯莱维",
+        "value": 45000000.0,
+        "starts": 3
+      },
+      {
+        "player": "Ben White",
+        "player_cn": "贝恩夫希特",
+        "value": 30000000.0,
+        "starts": 3
+      },
+      {
+        "player": "David Raya",
+        "player_cn": "达维德拉伊阿",
+        "value": 30000000.0,
+        "starts": 4
+      },
+      {
+        "player": "Leandro Trossard",
+        "player_cn": "莱阿恩德罗特",
+        "value": 18000000.0,
+        "starts": 3
+      }
+    ]
+  }
+}

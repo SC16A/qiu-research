@@ -1,0 +1,948 @@
+{
+  "date": "2026-11-08",
+  "leagues": [
+    {
+      "code": "F1",
+      "name": "法甲",
+      "matches": [
+        {
+          "league": "F1",
+          "league_cn": "法甲",
+          "date": "2026-11-08",
+          "time": "14:00",
+          "time_bj": "22:00",
+          "home": "Rennes",
+          "away": "Lille",
+          "home_cn": "雷恩",
+          "away_cn": "里尔",
+          "result": {
+            "h": 1,
+            "a": 2
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.3761,
+            "d": 0.2525,
+            "a": 0.3714
+          },
+          "lean": "H",
+          "confidence": 0.3761,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.4445,
+            "d": 0.2571,
+            "a": 0.2985
+          },
+          "divergence_pt": 7.29,
+          "ah": {
+            "line": -0.25,
+            "home": 1.88,
+            "away": 1.98,
+            "line_close": -0.25
+          }
+        },
+        {
+          "league": "F1",
+          "league_cn": "法甲",
+          "date": "2026-11-08",
+          "time": "19:45",
+          "time_bj": "次日03:45",
+          "home": "Lens",
+          "away": "Marseille",
+          "home_cn": "朗斯",
+          "away_cn": "马赛",
+          "result": {
+            "h": 1,
+            "a": 2
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.4729,
+            "d": 0.2396,
+            "a": 0.2875
+          },
+          "lean": "H",
+          "confidence": 0.4729,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.4265,
+            "d": 0.2454,
+            "a": 0.328
+          },
+          "divergence_pt": 4.63,
+          "ah": {
+            "line": -0.25,
+            "home": 2.03,
+            "away": 1.93,
+            "line_close": -0.25
+          }
+        },
+        {
+          "league": "F1",
+          "league_cn": "法甲",
+          "date": "2026-11-08",
+          "time": "16:15",
+          "time_bj": "次日00:15",
+          "home": "Le Mans",
+          "away": "Monaco",
+          "home_cn": "勒芒",
+          "away_cn": "摩纳哥",
+          "result": {
+            "h": 1,
+            "a": 1
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.2485,
+            "d": 0.2195,
+            "a": 0.532
+          },
+          "lean": "A",
+          "confidence": 0.532,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.2156,
+            "d": 0.2353,
+            "a": 0.5491
+          },
+          "divergence_pt": 3.29,
+          "ah": {
+            "line": 0.75,
+            "home": 1.93,
+            "away": 1.93,
+            "line_close": 0.75
+          }
+        },
+        {
+          "league": "F1",
+          "league_cn": "法甲",
+          "date": "2026-11-08",
+          "time": "16:15",
+          "time_bj": "次日00:15",
+          "home": "Brest",
+          "away": "Lyon",
+          "home_cn": "布雷斯特",
+          "away_cn": "里昂",
+          "result": {
+            "h": 2,
+            "a": 0
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.3152,
+            "d": 0.2412,
+            "a": 0.4436
+          },
+          "lean": "A",
+          "confidence": 0.4436,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.3401,
+            "d": 0.2732,
+            "a": 0.3867
+          },
+          "divergence_pt": 5.69,
+          "ah": {
+            "line": 0.0,
+            "home": 2.03,
+            "away": 1.83,
+            "line_close": 0.0
+          }
+        },
+        {
+          "league": "F1",
+          "league_cn": "法甲",
+          "date": "2026-11-08",
+          "time": "16:15",
+          "time_bj": "次日00:15",
+          "home": "Angers",
+          "away": "Nice",
+          "home_cn": "昂热",
+          "away_cn": "尼斯",
+          "result": {
+            "h": 0,
+            "a": 2
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.3008,
+            "d": 0.2594,
+            "a": 0.4399
+          },
+          "lean": "A",
+          "confidence": 0.4399,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.2741,
+            "d": 0.2575,
+            "a": 0.4684
+          },
+          "divergence_pt": 2.85,
+          "ah": {
+            "line": 0.5,
+            "home": 1.83,
+            "away": 2.03,
+            "line_close": 0.5
+          }
+        },
+        {
+          "league": "F1",
+          "league_cn": "法甲",
+          "date": "2026-11-08",
+          "time": "16:15",
+          "time_bj": "次日00:15",
+          "home": "Le Havre",
+          "away": "Lorient",
+          "home_cn": "勒阿弗尔",
+          "away_cn": "洛里昂",
+          "result": {
+            "h": 0,
+            "a": 2
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.3374,
+            "d": 0.2632,
+            "a": 0.3994
+          },
+          "lean": "A",
+          "confidence": 0.3994,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.3354,
+            "d": 0.2872,
+            "a": 0.3774
+          },
+          "divergence_pt": 2.4,
+          "ah": {
+            "line": 0.0,
+            "home": 2.05,
+            "away": 1.8,
+            "line_close": 0.25
+          }
+        }
+      ],
+      "count": 6,
+      "avg_confidence": 0.444,
+      "max_divergence_pt": 7.29
+    },
+    {
+      "code": "I1",
+      "name": "意甲",
+      "matches": [
+        {
+          "league": "I1",
+          "league_cn": "意甲",
+          "date": "2026-11-08",
+          "time": "19:45",
+          "time_bj": "次日03:45",
+          "home": "Fiorentina",
+          "away": "Juventus",
+          "home_cn": "佛罗伦萨",
+          "away_cn": "尤文图斯",
+          "result": {
+            "h": 2,
+            "a": 2
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.2564,
+            "d": 0.2718,
+            "a": 0.4718
+          },
+          "lean": "A",
+          "confidence": 0.4718,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.2777,
+            "d": 0.266,
+            "a": 0.4564
+          },
+          "divergence_pt": 2.12,
+          "ah": {
+            "line": 0.5,
+            "home": 1.75,
+            "away": 2.1,
+            "line_close": 0.25
+          }
+        },
+        {
+          "league": "I1",
+          "league_cn": "意甲",
+          "date": "2026-11-08",
+          "time": "14:00",
+          "time_bj": "22:00",
+          "home": "Genoa",
+          "away": "Milan",
+          "home_cn": "热那亚",
+          "away_cn": "AC米兰",
+          "result": {
+            "h": 1,
+            "a": 2
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.2206,
+            "d": 0.2623,
+            "a": 0.5171
+          },
+          "lean": "A",
+          "confidence": 0.5171,
+          "score_top": "0-1",
+          "market": {
+            "h": 0.2082,
+            "d": 0.269,
+            "a": 0.5228
+          },
+          "divergence_pt": 1.24,
+          "ah": {
+            "line": 0.5,
+            "home": 2.05,
+            "away": 1.8,
+            "line_close": 0.5
+          }
+        },
+        {
+          "league": "I1",
+          "league_cn": "意甲",
+          "date": "2026-11-08",
+          "time": "17:00",
+          "time_bj": "次日01:00",
+          "home": "Inter",
+          "away": "Como",
+          "home_cn": "国际米兰",
+          "away_cn": "科莫",
+          "result": {
+            "h": 2,
+            "a": 0
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.5225,
+            "d": 0.2658,
+            "a": 0.2116
+          },
+          "lean": "H",
+          "confidence": 0.5225,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.5057,
+            "d": 0.233,
+            "a": 0.2613
+          },
+          "divergence_pt": 4.97,
+          "ah": {
+            "line": -0.5,
+            "home": 1.87,
+            "away": 2.03,
+            "line_close": -0.25
+          }
+        },
+        {
+          "league": "I1",
+          "league_cn": "意甲",
+          "date": "2026-11-08",
+          "time": "11:30",
+          "time_bj": "19:30",
+          "home": "Napoli",
+          "away": "Lazio",
+          "home_cn": "那不勒斯",
+          "away_cn": "拉齐奥",
+          "result": {
+            "h": 1,
+            "a": 1
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.4188,
+            "d": 0.2917,
+            "a": 0.2895
+          },
+          "lean": "H",
+          "confidence": 0.4188,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.416,
+            "d": 0.2673,
+            "a": 0.3167
+          },
+          "divergence_pt": 2.72,
+          "ah": {
+            "line": -0.25,
+            "home": 2.0,
+            "away": 1.87,
+            "line_close": -0.25
+          }
+        },
+        {
+          "league": "I1",
+          "league_cn": "意甲",
+          "date": "2026-11-08",
+          "time": "14:00",
+          "time_bj": "22:00",
+          "home": "Monza",
+          "away": "Atalanta",
+          "home_cn": "蒙扎",
+          "away_cn": "亚特兰大",
+          "result": {
+            "h": 0,
+            "a": 1
+          },
+          "stale": false,
+          "alerts": [
+            "divergence"
+          ],
+          "probs": {
+            "h": 0.1693,
+            "d": 0.2168,
+            "a": 0.6139
+          },
+          "lean": "A",
+          "confidence": 0.6139,
+          "score_top": "1-2",
+          "market": {
+            "h": 0.2887,
+            "d": 0.2491,
+            "a": 0.4622
+          },
+          "divergence_pt": 15.17,
+          "ah": {
+            "line": 0.5,
+            "home": 1.75,
+            "away": 2.05,
+            "line_close": 0.5
+          }
+        }
+      ],
+      "count": 5,
+      "avg_confidence": 0.509,
+      "max_divergence_pt": 15.17
+    },
+    {
+      "code": "SP1",
+      "name": "西甲",
+      "matches": [
+        {
+          "league": "SP1",
+          "league_cn": "西甲",
+          "date": "2026-11-08",
+          "time": "17:30",
+          "time_bj": "次日01:30",
+          "home": "Celta",
+          "away": "Levante",
+          "home_cn": "塞尔塔",
+          "away_cn": "莱万特",
+          "result": {
+            "h": 0,
+            "a": 0
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.5246,
+            "d": 0.252,
+            "a": 0.2234
+          },
+          "lean": "H",
+          "confidence": 0.5246,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.5048,
+            "d": 0.2642,
+            "a": 0.231
+          },
+          "divergence_pt": 1.98,
+          "ah": {
+            "line": -0.5,
+            "home": 1.95,
+            "away": 2.0,
+            "line_close": -0.5
+          }
+        },
+        {
+          "league": "SP1",
+          "league_cn": "西甲",
+          "date": "2026-11-08",
+          "time": "20:00",
+          "time_bj": "次日04:00",
+          "home": "Ath Madrid",
+          "away": "Barcelona",
+          "home_cn": "马德里竞技",
+          "away_cn": "巴塞罗那",
+          "result": {
+            "h": 1,
+            "a": 2
+          },
+          "stale": false,
+          "alerts": [
+            "divergence"
+          ],
+          "probs": {
+            "h": 0.2924,
+            "d": 0.2722,
+            "a": 0.4354
+          },
+          "lean": "A",
+          "confidence": 0.4354,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.2542,
+            "d": 0.2215,
+            "a": 0.5244
+          },
+          "divergence_pt": 8.9,
+          "ah": {
+            "line": 0.75,
+            "home": 1.83,
+            "away": 2.05,
+            "line_close": 0.5
+          }
+        },
+        {
+          "league": "SP1",
+          "league_cn": "西甲",
+          "date": "2026-11-08",
+          "time": "13:00",
+          "time_bj": "21:00",
+          "home": "Elche",
+          "away": "Betis",
+          "home_cn": "埃尔切",
+          "away_cn": "皇家贝蒂斯",
+          "result": {
+            "h": 0,
+            "a": 2
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.3117,
+            "d": 0.2839,
+            "a": 0.4044
+          },
+          "lean": "A",
+          "confidence": 0.4044,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.293,
+            "d": 0.2552,
+            "a": 0.4518
+          },
+          "divergence_pt": 4.74,
+          "ah": {
+            "line": 0.5,
+            "home": 1.75,
+            "away": 2.1,
+            "line_close": 0.75
+          }
+        },
+        {
+          "league": "SP1",
+          "league_cn": "西甲",
+          "date": "2026-11-08",
+          "time": "15:15",
+          "time_bj": "23:15",
+          "home": "Sociedad",
+          "away": "Vallecano",
+          "home_cn": "皇家社会",
+          "away_cn": "巴列卡诺",
+          "result": {
+            "h": 1,
+            "a": 0
+          },
+          "stale": false,
+          "alerts": [
+            "divergence"
+          ],
+          "probs": {
+            "h": 0.4733,
+            "d": 0.2698,
+            "a": 0.2569
+          },
+          "lean": "H",
+          "confidence": 0.4733,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.5626,
+            "d": 0.2299,
+            "a": 0.2075
+          },
+          "divergence_pt": 8.92,
+          "ah": {
+            "line": -0.75,
+            "home": 1.85,
+            "away": 2.0,
+            "line_close": -0.5
+          }
+        },
+        {
+          "league": "SP1",
+          "league_cn": "西甲",
+          "date": "2026-11-08",
+          "time": "17:30",
+          "time_bj": "次日01:30",
+          "home": "Villarreal",
+          "away": "Getafe",
+          "home_cn": "比利亚雷亚尔",
+          "away_cn": "赫塔菲",
+          "result": {
+            "h": 2,
+            "a": 0
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.6114,
+            "d": 0.2384,
+            "a": 0.1502
+          },
+          "lean": "H",
+          "confidence": 0.6114,
+          "score_top": "1-0",
+          "market": {
+            "h": 0.6574,
+            "d": 0.2128,
+            "a": 0.1298
+          },
+          "divergence_pt": 4.6,
+          "ah": {
+            "line": -1.25,
+            "home": 1.98,
+            "away": 1.88,
+            "line_close": -1.0
+          }
+        }
+      ],
+      "count": 5,
+      "avg_confidence": 0.49,
+      "max_divergence_pt": 8.92
+    },
+    {
+      "code": "E0",
+      "name": "英超",
+      "matches": [
+        {
+          "league": "E0",
+          "league_cn": "英超",
+          "date": "2026-11-08",
+          "time": "14:00",
+          "time_bj": "22:00",
+          "home": "Sunderland",
+          "away": "Chelsea",
+          "home_cn": "桑德兰",
+          "away_cn": "切尔西",
+          "result": {
+            "h": 1,
+            "a": 0
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.2748,
+            "d": 0.2674,
+            "a": 0.4578
+          },
+          "lean": "A",
+          "confidence": 0.4578,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.2519,
+            "d": 0.26,
+            "a": 0.4881
+          },
+          "divergence_pt": 3.03,
+          "ah": {
+            "line": 0.5,
+            "home": 1.93,
+            "away": 1.93,
+            "line_close": 0.25
+          }
+        },
+        {
+          "league": "E0",
+          "league_cn": "英超",
+          "date": "2026-11-08",
+          "time": "16:30",
+          "time_bj": "次日00:30",
+          "home": "Man United",
+          "away": "Aston Villa",
+          "home_cn": "曼联",
+          "away_cn": "阿斯顿维拉",
+          "result": {
+            "h": 4,
+            "a": 4
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.4094,
+            "d": 0.2681,
+            "a": 0.3225
+          },
+          "lean": "H",
+          "confidence": 0.4094,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.4436,
+            "d": 0.2549,
+            "a": 0.3015
+          },
+          "divergence_pt": 3.42,
+          "ah": {
+            "line": -0.25,
+            "home": 1.88,
+            "away": 2.03,
+            "line_close": -0.5
+          }
+        },
+        {
+          "league": "E0",
+          "league_cn": "英超",
+          "date": "2026-11-08",
+          "time": "14:00",
+          "time_bj": "22:00",
+          "home": "Ipswich",
+          "away": "Bournemouth",
+          "home_cn": "伊普斯维奇",
+          "away_cn": "伯恩茅斯",
+          "result": {
+            "h": 1,
+            "a": 2
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.2104,
+            "d": 0.2347,
+            "a": 0.5549
+          },
+          "lean": "A",
+          "confidence": 0.5549,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.2487,
+            "d": 0.2549,
+            "a": 0.4965
+          },
+          "divergence_pt": 5.84,
+          "ah": {
+            "line": 0.5,
+            "home": 1.93,
+            "away": 1.93,
+            "line_close": 0.5
+          }
+        },
+        {
+          "league": "E0",
+          "league_cn": "英超",
+          "date": "2026-11-08",
+          "time": "14:00",
+          "time_bj": "22:00",
+          "home": "Crystal Palace",
+          "away": "Liverpool",
+          "home_cn": "水晶宫",
+          "away_cn": "利物浦",
+          "result": {
+            "h": 1,
+            "a": 3
+          },
+          "stale": false,
+          "alerts": [
+            "divergence"
+          ],
+          "probs": {
+            "h": 0.2431,
+            "d": 0.2568,
+            "a": 0.5
+          },
+          "lean": "A",
+          "confidence": 0.5,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.1804,
+            "d": 0.2214,
+            "a": 0.5982
+          },
+          "divergence_pt": 9.82,
+          "ah": {
+            "line": 1.0,
+            "home": 1.9,
+            "away": 1.95,
+            "line_close": 1.0
+          }
+        },
+        {
+          "league": "E0",
+          "league_cn": "英超",
+          "date": "2026-11-08",
+          "time": "14:00",
+          "time_bj": "22:00",
+          "home": "Brighton",
+          "away": "Brentford",
+          "home_cn": "布莱顿",
+          "away_cn": "布伦特福德",
+          "result": {
+            "h": 2,
+            "a": 0
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.4881,
+            "d": 0.2579,
+            "a": 0.254
+          },
+          "lean": "H",
+          "confidence": 0.4881,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.4954,
+            "d": 0.2449,
+            "a": 0.2597
+          },
+          "divergence_pt": 1.3,
+          "ah": {
+            "line": -0.5,
+            "home": 1.9,
+            "away": 1.95,
+            "line_close": -0.5
+          }
+        }
+      ],
+      "count": 5,
+      "avg_confidence": 0.482,
+      "max_divergence_pt": 9.82
+    },
+    {
+      "code": "D1",
+      "name": "德甲",
+      "matches": [
+        {
+          "league": "D1",
+          "league_cn": "德甲",
+          "date": "2026-11-08",
+          "time": "18:30",
+          "time_bj": "次日02:30",
+          "home": "Hoffenheim",
+          "away": "Schalke 04",
+          "home_cn": "霍芬海姆",
+          "away_cn": "沙尔克04",
+          "result": {
+            "h": 2,
+            "a": 1
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.5801,
+            "d": 0.2601,
+            "a": 0.1598
+          },
+          "lean": "H",
+          "confidence": 0.5801,
+          "score_top": "1-0",
+          "market": {
+            "h": 0.5907,
+            "d": 0.2173,
+            "a": 0.1921
+          },
+          "divergence_pt": 4.28,
+          "ah": {
+            "line": -0.75,
+            "home": 1.73,
+            "away": 2.1,
+            "line_close": -1.0
+          }
+        },
+        {
+          "league": "D1",
+          "league_cn": "德甲",
+          "date": "2026-11-08",
+          "time": "16:30",
+          "time_bj": "次日00:30",
+          "home": "Freiburg",
+          "away": "Union Berlin",
+          "home_cn": "弗赖堡",
+          "away_cn": "柏林联合",
+          "result": {
+            "h": 2,
+            "a": 0
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.5772,
+            "d": 0.2368,
+            "a": 0.186
+          },
+          "lean": "H",
+          "confidence": 0.5772,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.6269,
+            "d": 0.214,
+            "a": 0.159
+          },
+          "divergence_pt": 4.98,
+          "ah": {
+            "line": -1.25,
+            "home": 2.1,
+            "away": 1.8,
+            "line_close": -1.25
+          }
+        },
+        {
+          "league": "D1",
+          "league_cn": "德甲",
+          "date": "2026-11-08",
+          "time": "14:30",
+          "time_bj": "22:30",
+          "home": "FC Koln",
+          "away": "Leverkusen",
+          "home_cn": "科隆",
+          "away_cn": "勒沃库森",
+          "result": {
+            "h": 1,
+            "a": 2
+          },
+          "stale": false,
+          "alerts": [],
+          "probs": {
+            "h": 0.1913,
+            "d": 0.249,
+            "a": 0.5597
+          },
+          "lean": "A",
+          "confidence": 0.5597,
+          "score_top": "1-1",
+          "market": {
+            "h": 0.2427,
+            "d": 0.2334,
+            "a": 0.5239
+          },
+          "divergence_pt": 5.14,
+          "ah": {
+            "line": 0.5,
+            "home": 2.05,
+            "away": 1.8,
+            "line_close": 1.0
+          }
+        }
+      ],
+      "count": 3,
+      "avg_confidence": 0.572,
+      "max_divergence_pt": 5.14
+    }
+  ],
+  "total": 24,
+  "alerts": 4
+}
