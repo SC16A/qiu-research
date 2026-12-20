@@ -9,7 +9,7 @@ export interface Filters {
   league: string | null
   /** 置信度下限，0~1；0 = 全部 */
   minConf: number
-  /** 仅显示 🎯 高把握稳胆 */
+  /** 仅显示高置信样本 */
   steadyOnly: boolean
   /** 仅显示 🥇 模型+AI 双重验证一致场次 */
   dualOnly: boolean
@@ -193,7 +193,7 @@ export function MatchesToolbar({
         )}
       </div>
 
-      {/* 第二行：五大联赛快捷胶囊 + 稳胆/风控/竞彩筛选 + 搜索 */}
+      {/* 第二行：五大联赛快捷胶囊 + 高置信/风控/公开编号筛选 + 搜索 */}
       <div className="mt-2.5 flex flex-wrap items-center gap-1.5 border-t border-line-soft pt-2.5">
         {leagueCounts.length > 0 && (
           <div className="flex flex-wrap items-center gap-1">

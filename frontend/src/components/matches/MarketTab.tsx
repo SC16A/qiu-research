@@ -18,7 +18,7 @@ import type { TermId } from '../../lib/glossary'
 import { OddsCurveCard } from './OddsCurveCard'
 
 export function MarketTab({ match }: { match: MatchItem }) {
-  // 盘口信息仅读取本地/已同步赔率、亚盘、竞彩与走势，不主动触发技术统计与首发外部请求
+  // 市场因子仅读取本地/已同步参考系数、让球指数与走势，不主动触发技术统计与首发外部请求
   const state = useAsync(
     () =>
       api.info(match.date, match.home, match.away, {
@@ -183,7 +183,7 @@ function MarketMoveCard({ move }: { move: MarketMove }) {
 }
 
 /* ------------------------------------------------------------------ */
-/* 亚盘：初盘 → 终盘 + 盘口变化 + 强热门警告                              */
+/* 让球指数：初始基准 → 赛前终值 + 指数变化 + 强热门警告                              */
 /* ------------------------------------------------------------------ */
 
 function AhCard({ ah }: { ah: AsianHandicap }) {
@@ -360,7 +360,7 @@ function AhBox({
 }
 
 /* ------------------------------------------------------------------ */
-/* 各家赔率表格（全部机构名均已脱敏打码，前端额外兜底防原始外文名泄露）         */
+/* 各源参考系数表格（全部数据源名均已脱敏打码，前端额外兜底防原始外文名泄露）         */
 /* ------------------------------------------------------------------ */
 
 function safeBookLabel(b: BookOdds, idx: number): string {

@@ -1,6 +1,6 @@
 # 绿茵数研 · Qiu Research Platform（开源核心版）
 
-**五大联赛概率校准建模 · 免费 ESPN 实时首发与轮换预警 · 多机构盘口追踪 · 双轨盲测 AI 三重验证与量化实验室**
+**五大联赛概率校准建模 · 免费 ESPN 实时首发与轮换预警 · 多源市场基准追踪 · 双轨盲测 AI 三重验证与量化实验室**
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](./LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB.svg)](https://www.python.org/)
@@ -40,9 +40,9 @@
 - **零付费 Key 即可跑通核心闭环**：不填任何付费 Key 也能直接基于免费 `football-data.co.uk` 历史赛果、免费 `ClubElo` 欧战战力，以及自研**免费无限制 ESPN 通道（`espn_source.py`）**跑齐概率建模、赛前官方首发与赛后技术统计。
 - **Shin（申氏）去水 + 逆溢价率加权共识**：内置精确二分法求解 Shin (1991/1993) 模型剥离冷门长尾抽水偏差，按 `1 / margin^1.5` 向低溢价做市源倾斜，并与 **Dixon-Coles** 及泊松精确对齐比分矩阵融合。
 - **免费 3 分钟级赛前首发与轮换冲击评估**：赛前 `T-80m ~ T-0m` 动态切至每 3 分钟并发轮询免费 ESPN 接口（`0` API 额度，96/96 五大联赛球队全映射），对比近期常规主力名单，首发公布后秒级点亮**大幅轮换预警**。
-- **UTC 锚定 5 档自适应盘口追踪引擎**：配置可选的 `API-Football` 免费档（100 次/天）后，将 ~90% 额度专攻多机构实时 `1X2` + 亚盘主盘 + `大小球 2.5` 走势，内置 `92 - 2 × 未开赛场数` 留存护栏与终盘冲刺档，大周末也不会提前耗尽额度，跨零点欧陆夜场（`00:30–04:00`）全程不丢终盘。
-- **去锚定双轨 AI 三重验证**：在量化模型之外并行引入两套独立的 DeepSeek 验证轨——**Track 1（去锚定市场+资讯审计）** 与 **Track 2（纯基本面盲测，彻底隐去盘口与模型结论）**，实证筛选高置信共识与低效陷阱。
-- **AI 量化组合实验室（`arena.py`）**：自动识别当日主波次开球时间，等待免费通道抓齐官方首发并刷新首发后盘口再由 DeepSeek 生成每期 `100 pts` 不可篡改模拟研究组合，留存完整推理链并在完赛后自动核验净值。
+- **UTC 锚定 5 档自适应市场基准追踪引擎**：配置可选的 `API-Football` 免费档（100 次/天）后，将 ~90% 额度专攻多源实时 `1X2` + 让球指数 + `大小球 2.5` 走势，内置 `92 - 2 × 未开赛场数` 留存护栏与临场终值冲刺档，大周末也不会提前耗尽额度，跨零点欧陆夜场（`00:30–04:00`）全程不丢赛前终值。
+- **去锚定双轨 AI 三重验证**：在量化模型之外并行引入两套独立的 DeepSeek 验证轨——**Track 1（去锚定市场+资讯审计）** 与 **Track 2（纯基本面盲测，彻底隐去市场基准与模型结论）**，实证筛选高置信共识与低效陷阱。
+- **AI 量化组合实验室（`arena.py`）**：自动识别当日主波次开球时间，等待免费通道抓齐官方首发并刷新首发后市场基准再由 DeepSeek 生成每期 `100 pts` 不可篡改模拟研究组合，留存完整推理链并在完赛后自动核验净值。
 
 ---
 
@@ -70,7 +70,7 @@ flowchart LR
     FD["football-data.co.uk\n免费历史赛果与赛程"] --> Core["量化建模核心\nShin 去水 + Dixon-Coles\n+ 泊松对齐比分矩阵"]
     CE["ClubElo & xG\n免费欧战战力"] --> Core
     ESPN["ESPN 公开足球接口\n免费 0 额度 · T-80m..0m"] --> LU["官方首发 / 轮换冲击\n赛后统计与关键事件"]
-    AF["API-Football（可选）\n100次/天专攻实时盘口"] --> Odds["5档自适应盘口引擎\n1X2 + 亚盘 + 大小球2.5"]
+    AF["API-Football（可选）\n100次/天专攻实时市场基准"] --> Odds["5档自适应市场基准引擎\n1X2 + 让球指数 + 大小球2.5"]
     LU --> Core
     Odds --> Core
     Core --> API["FastAPI 服务\n+ 动态后台调度器"]
@@ -84,7 +84,7 @@ flowchart LR
 
 本仓库采用 **Open-Core + GNU AGPL-3.0** 模式（详见 [LICENSE](./LICENSE)）：
 
-- **本仓库完整开源（AGPL-3.0）**：核心概率与比分建模引擎、免费 ESPN 首发与赛后统计通道、5 档自适应盘口引擎、双轨盲测 AI 三重验证、AI 量化实验室、动态调度器、FastAPI 接口、Docker 一键部署配置与 React 前端界面。
+- **本仓库完整开源（AGPL-3.0）**：核心概率与比分建模引擎、免费 ESPN 首发与赛后统计通道、5 档自适应市场基准引擎、双轨盲测 AI 三重验证、AI 量化实验室、动态调度器、FastAPI 接口、Docker 一键部署配置与 React 前端界面。
 - **保留为线上站私有模块（未包含于本仓库）**：托管站 [6a6a6.xyz](https://6a6a6.xyz) 的账号注册登录、激活码计费系统、邮件发信服务、用户反馈工单、访客反爬统计与宣传图文生成后台。
 
 > 根据 **AGPL-3.0** 第 13 条：如果你修改本项目并将其部署到服务器对外提供网站或网络 API 服务，必须以 AGPL-3.0 协议向所有联网用户公开完整的服务端源代码。
@@ -160,5 +160,5 @@ npm run dev
 - 历史赛果与基础赛程：[football-data.co.uk](https://www.football-data.co.uk/)
 - 官方赛前首发与赛后技术统计/事件：ESPN 公开足球数据接口
 - 欧战战力评级：[ClubElo](http://clubelo.com/)
-- 可选实时盘口、伤停与赛程同步：[API-Football](https://www.api-football.com/)、[football-data.org](https://www.football-data.org/)
+- 可选实时市场基准、伤停与赛程同步：[API-Football](https://www.api-football.com/)、[football-data.org](https://www.football-data.org/)
 - 可选大语言模型推理：[DeepSeek](https://platform.deepseek.com/)

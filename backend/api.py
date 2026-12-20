@@ -5,7 +5,7 @@ Start locally:
 
 Environment variables (see .env.example):
     DEEPSEEK_API_KEY      Optional: enables DeepSeek dual-track AI analysis, follow-up chat, and Quant Lab
-    API_FOOTBALL_KEY      Optional: enables multi-bookmaker live odds tracking & injuries
+    API_FOOTBALL_KEY      Optional: enables multi-source live market benchmarks & injuries
     FOOTBALL_DATA_TOKEN   Optional: enables fast fixture/result sync via football-data.org
     QIU_ADMIN_TOKEN       Optional: bearer token for /api/admin/* triggers (localhost-only if unset)
     CORS_ORIGINS          Optional: comma-separated CORS origins (default: *)
@@ -37,7 +37,7 @@ from qiu.report import fit_league_models, predict_fixture
 
 app = FastAPI(
     title="Qiu Research API (Open-Core)",
-    description="Quantitative football probability calibration, free ESPN live lineups, multi-bookmaker odds tracking, and dual-track blind-AI verification.",
+    description="Quantitative football probability calibration, free ESPN live lineups, multi-source market consensus tracking, and dual-track blind-AI verification.",
     version="1.0.0",
 )
 

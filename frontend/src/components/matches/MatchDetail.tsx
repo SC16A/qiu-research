@@ -47,7 +47,7 @@ export function MatchDetail({
 }) {
   const [tab, setTab] = useState<TabKey>('prediction')
 
-  // 点开一场比赛时静默并发预热「盘口风控（零外部额度）」与「AI 解读缓存」，切页签零等待
+  // 点开一场比赛时静默并发预热「市场因子（零外部额度）」与「AI 解读缓存」，切页签零等待
   useEffect(() => {
     void api.info(m.date, m.home, m.away, { stats: false, lineups: false }).catch(() => {})
     void api.matchAiCache(m.date, m.home, m.away).catch(() => {})
@@ -320,7 +320,7 @@ export function MatchDetail({
               <span>{rotFav ? `官方首发大幅轮换预警（${rotSideLabel}）` : `官方首发大幅轮换提示（${rotSideLabel}）`}</span>
             </span>
             <span className="text-[11px] opacity-95">
-              {m.lineup_note ?? '官方首发显示常规主力缺席较多，建议结合阵容完整度与赛前盘口综合评估。'}
+              {m.lineup_note ?? '官方首发显示常规主力缺席较多，建议结合阵容完整度与赛前市场基准综合评估。'}
             </span>
           </div>
         )}

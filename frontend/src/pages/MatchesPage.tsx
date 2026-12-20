@@ -479,7 +479,7 @@ export function MatchesPage() {
 }
 
 /* ------------------------------------------------------------------ */
-/* 右栏默认视图：当日稳胆精选与机构风控看板（无任何旧算法冗余模块）      */
+/* 右栏默认视图：当日高置信精选与市场因子看板（无任何旧算法冗余模块）      */
 /* ------------------------------------------------------------------ */
 
 function MatchdaySpotlight({
@@ -513,7 +513,7 @@ function MatchdaySpotlight({
 }) {
   const allMatches = useMemo(() => leagues.flatMap((g) => g.matches), [leagues])
 
-  // 1. 今日高把握稳胆精选（优先稳胆，不足时按把握度补齐前 4 场）
+  // 1. 今日高置信样本精选（优先高置信，不足时按置信度补齐前 4 场）
   const steadyTop = useMemo(() => {
     return [...allMatches]
       .filter((m) => m.confidence != null)

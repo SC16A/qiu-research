@@ -1,6 +1,6 @@
 # Qiu Research Platform (Open-Core)
 
-**Quantitative Football Probability Calibration, Free ESPN Live Lineups, Multi-Bookmaker Market Tracking & Dual-Track Blind-AI Verification.**
+**Quantitative Football Probability Calibration, Free ESPN Live Lineups, Multi-Source Market Consensus Tracking & Dual-Track Blind-AI Verification.**
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](./LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB.svg)](https://www.python.org/)
@@ -40,7 +40,7 @@ Most open-source football prediction repositories are static notebooks fitting a
 - **Zero-Key Core Bootstrap**: Runs out of the box with **zero paid API keys** using free historical match archives (`football-data.co.uk`), free `ClubElo` ratings, and a custom **free unlimited ESPN adapter** (`espn_source.py`) for official pre-match starting XIs and post-match stats/events.
 - **Shin (1991/1993) De-Vig & Sharp-Weighted Consensus**: Exact monotonic bisection solver stripping favorite–longshot overround bias, weighted by `1 / margin^1.5` so sharp low-margin markets dominate over retail noise, coupled with **Dixon-Coles** & aligned Poisson exact-score matrices.
 - **Free 3-Minute Pre-Match Lineups & Rotation Shock Detection**: Automatically polls ESPN every 3 minutes inside `T-80m..T-0m` (`0` quota), maps 96/96 Big-5 clubs, compares official XI against each team's recent regular starters, and triggers live **Heavy Rotation Alerts** immediately.
-- **UTC-Anchored Adaptive Odds & Market-Movement Engine**: Dedicates optional `API-Football` free-tier quota (`100 req/day`) to 5-tier kickoff-aware multi-bookmaker tracking (`1X2` + Asian Handicap + `Over/Under 2.5`), with adaptive closing-line quota reservation so heavy weekend slates never exhaust quota before late headliners.
+- **UTC-Anchored Adaptive Market-Movement Engine**: Dedicates optional `API-Football` free-tier quota (`100 req/day`) to 5-tier kickoff-aware multi-source market benchmark tracking (`1X2` + Asian Handicap + `Over/Under 2.5`), with adaptive closing-benchmark quota reservation so heavy weekend slates never exhaust quota before late headliners.
 - **Dual-Track Blind-AI Triple Verification (De-Anchored LLM Audit)**: Combines the quantitative model with two independent DeepSeek tracks—**Track 1 (De-Anchored Market & News Auditor)** and **Track 2 (Pure Blind Context Verdict with zero odds & zero model hints)**—to empirically detect high-conviction consensus vs. traps.
 - **AI Quantitative Portfolio Lab (`arena.py`)**: Waits dynamically for each matchday's primary kickoff wave to publish official lineups, refreshes post-lineup odds, and logs auditable, immutable 100-pt virtual research allocations with full reasoning traces and automatic post-match settlement.
 
@@ -84,7 +84,7 @@ flowchart LR
 
 This project is released under **GNU AGPL-3.0** ([LICENSE](./LICENSE)) following an **Open-Core** model:
 
-- **Included in this repository (AGPL-3.0)**: Complete statistical modeling & calibration engine, free ESPN live lineup & post-match adapter, adaptive multi-bookmaker odds engine, dual-track blind-AI verification, AI Quant Lab, dynamic scheduler, CLI, FastAPI server, Docker deployment, and React frontend.
+- **Included in this repository (AGPL-3.0)**: Complete statistical modeling & calibration engine, free ESPN live lineup & post-match adapter, adaptive multi-source market benchmark engine, dual-track blind-AI verification, AI Quant Lab, dynamic scheduler, CLI, FastAPI server, Docker deployment, and React frontend.
 - **Excluded (private hosted operations on [6a6a6.xyz](https://6a6a6.xyz))**: User account registration/login, activation-code billing, transactional SMTP/Resend email, user feedback ticketing, anti-bot traffic telemetry, and promotional social-card rendering.
 
 > Under **AGPL-3.0**, if you deploy a modified version of this software as a network service / website, you must make the complete source code of your deployed version available under AGPL-3.0.
@@ -147,7 +147,7 @@ All keys in [`.env.example`](./.env.example) are **strictly optional**—never c
 |---|:---:|---|
 | *(none)* | — | Full Big-5 historical data, Dixon-Coles + Shin models, standings, backtests, and **free ESPN pre-match lineups + post-match stats** |
 | `DEEPSEEK_API_KEY` | Optional | Dual-Track Blind-AI Triple Verification, daily match briefs, streaming match Q&A chat, and AI Quant Lab |
-| `API_FOOTBALL_KEY` | Optional | Dedicated multi-bookmaker live odds (`1X2` / Asian Handicap / `O/U 2.5`) & injury sync (`100 req/day` free tier) |
+| `API_FOOTBALL_KEY` | Optional | Dedicated multi-source live market benchmarks (`1X2` / Asian Handicap / `O/U 2.5`) & injury sync (`100 req/day` free tier) |
 | `FOOTBALL_DATA_TOKEN` | Optional | Fast recent result sync & 8-day upcoming fixtures via `football-data.org` |
 | `QIU_ADMIN_TOKEN` | Optional | Remote bearer token (`X-Admin-Token`) for manual `POST /api/admin/*` triggers (localhost-only if unset) |
 
@@ -167,7 +167,7 @@ All keys in [`.env.example`](./.env.example) are **strictly optional**—never c
 │       ├── espn_source.py     # Free unlimited ESPN lineups & post-match stats adapter
 │       ├── prematch.py        # 3-min dynamic pre-match lineup fetcher (T-80m..0m)
 │       ├── lineup_shock.py    # Starting XI vs. regular-starter rotation shock engine
-│       ├── odds_api.py        # UTC-anchored 5-tier adaptive multi-bookmaker odds engine
+│       ├── odds_api.py        # UTC-anchored 5-tier adaptive multi-source market engine
 │       ├── dual_verify.py     # Dual-track blind-AI triple verification & audit engine
 │       ├── ai.py              # DeepSeek Track-1 (market audit) + Track-2 (blind) + chat
 │       ├── arena.py           # AI Quant Lab (wave-aligned lineup-triggered portfolio)
