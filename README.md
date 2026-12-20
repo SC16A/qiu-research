@@ -1,6 +1,8 @@
-# Qiu Research Platform (Open-Core)
+# Qiu Research Platform (Open-Core) · 绿茵数研（足球量化研究平台）
 
 **Quantitative Football Probability Calibration, Free ESPN Live Lineups, Multi-Source Market Consensus Tracking & Dual-Track Blind-AI Verification.**
+
+*足球量化分析 · 五大联赛概率建模（Shin 去水 + Dixon-Coles）· 免费 ESPN 实时首发轮换预警 · 双轨盲测 AI 三重验证与量化组合实验室（AGPL-3.0 开源核心版）*
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](./LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB.svg)](https://www.python.org/)
